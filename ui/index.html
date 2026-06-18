@@ -1,0 +1,41 @@
+﻿<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>🐍 Snake Game 🐍</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+
+    <h2> 🐍 Snake Game 🐍 </h2>
+
+
+    <!--ekran startowy-->
+    <div id = "start-screen">
+
+        <label for="nickname">Nickname:</label>
+        <input type="text" id="nickname" required>
+
+        <label for="board-size">Board size (5-25):</label>
+        <input type="number" id="board-size" min="5" max="25" value="10">
+
+        <br><br>
+        <button onclick = "startGame()" >▶️ Play ▶️</button>
+        <button onclick= "loadHighScores()">🏆 High Scores 🏆</button>
+        <div id = "scores-list"></div>
+    </div>
+
+
+    <!--plansza-gry-->
+    <div id = "game-container" style = "display: none;">
+        <div id="game-board" class="board"></div>
+        <p id="status"></p>
+        <button onclick="resetGame()"> 🔄 Restart 🔄 </button>
+        <button onclick="goHome()"> 🏠 Home 🏠 </button>
+    </div>
+
+
+
+</body>
+</html>
